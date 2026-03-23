@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title>MagicOrigin</title>
+  <defs>
+    <linearGradient id="warm" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#c55a21"/>
+      <stop offset="100%" stop-color="#7f2f14"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#f7ecdd"/>
+  <path d="M28 86L50 34l16 33 13-22 21 41" fill="none" stroke="url(#warm)" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"/>
+  <circle cx="50" cy="34" r="7" fill="#2f6f64"/>
+  <circle cx="79" cy="45" r="7" fill="#2f6f64"/>
+  <circle cx="100" cy="86" r="7" fill="#2f6f64"/>
+</svg>
